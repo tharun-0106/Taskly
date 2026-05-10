@@ -1,0 +1,4 @@
+jwt.secret=your-secret-key-here
+spring.datasource.url=your-db-url
+spring.datasource.username=your-username
+spring.datasource.password=your-password
