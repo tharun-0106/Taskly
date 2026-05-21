@@ -2,6 +2,7 @@ package com.tharun.taskly.service;
 
 import com.tharun.taskly.models.Todo;
 import com.tharun.taskly.repository.TodoRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -11,10 +12,10 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
+@RequiredArgsConstructor
 public class TodoService {
-    //Autowire
-    @Autowired
-    private TodoRepository todoRepository;
+
+    private final TodoRepository todoRepository;
 
     public Todo createTodo(Todo todo){
         return todoRepository.save(todo); //create or update

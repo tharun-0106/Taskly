@@ -2,17 +2,18 @@ package com.tharun.taskly.service;
 
 import com.tharun.taskly.models.User;
 import com.tharun.taskly.repository.UserRepository;
+import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 @Service
+@RequiredArgsConstructor
 public class UserService {
-    //Autowire
-    @Autowired
-    private UserRepository userRepository;
 
-    public User createUser(User user){
-        return userRepository.save(user); //create or update
+    private final UserRepository userRepository;
+
+    public void createUser(User user){
+        userRepository.save(user);
     }
 
     public User getUserById(long id){

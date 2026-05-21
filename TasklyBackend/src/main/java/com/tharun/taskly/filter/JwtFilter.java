@@ -1,4 +1,4 @@
-package com.tharun.taskly;
+package com.tharun.taskly.filter;
 
 import com.tharun.taskly.utils.JwtUtil;
 import jakarta.servlet.FilterChain;

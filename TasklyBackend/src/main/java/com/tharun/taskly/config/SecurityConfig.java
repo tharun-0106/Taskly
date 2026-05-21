@@ -1,5 +1,6 @@
-package com.tharun.taskly;
+package com.tharun.taskly.config;
 
+import com.tharun.taskly.filter.JwtFilter;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;

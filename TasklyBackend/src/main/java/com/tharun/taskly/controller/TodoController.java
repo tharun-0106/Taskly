@@ -4,6 +4,7 @@ import com.tharun.taskly.service.TodoService;
 import com.tharun.taskly.models.Todo;
 import io.swagger.v3.oas.annotations.responses.ApiResponse;
 import io.swagger.v3.oas.annotations.responses.ApiResponses;
+import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
@@ -16,10 +17,10 @@ import java.util.List;
 @RestController
 @RequestMapping("/api/v1/todo")
 @Slf4j
+@RequiredArgsConstructor
 public class TodoController {
 
-    @Autowired
-    private TodoService todoService;
+    private final TodoService todoService;
 
     @GetMapping("/get")
     String getTodo(){
